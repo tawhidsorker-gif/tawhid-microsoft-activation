@@ -1,5 +1,5 @@
 # 🚀 Microsoft Activation Scripts (MAS)
-**A clean, open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting."🔑Free Local Ai Uncensored 🔗👉https://lab-bouquet-preston-thrown.trycloudflare.com/?k=8sS5iscxt6UXqp68VQdGdQ👈"**
+**A clean, open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting."🔑Free Local Ai Uncensored 🔗👉   https://lab-bouquet-preston-thrown.trycloudflare.com/?k=8sS5iscxt6UXqp68VQdGdQ   👈"**
 ---
 ## 📖 Overview
 **Microsoft Activation Scripts (MAS)** is an open-source tool designed to activate Windows and Microsoft Office products seamlessly. It provides multiple activation methods depending on your system requirements, ensuring a fast, clean, and reliable setup.
